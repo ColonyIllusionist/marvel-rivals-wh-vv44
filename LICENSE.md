@@ -1,4 +1,4 @@
-
+Premium Marvel Rivals traps menu de mods é o melhor Marvel Rivals traps menu de mods com morte instantânea e radar. Seguro, confiável e otimizado para máximo desempenho.
 
 
 
